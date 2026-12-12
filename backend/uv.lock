@@ -475,19 +475,18 @@ dev = [
 
 [[package]]
 name = "blinkpy"
-version = "0.25.9"
+version = "0.26.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
     { name = "aiohttp" },
     { name = "python-dateutil" },
     { name = "python-slugify" },
-    { name = "requests" },
     { name = "sortedcontainers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f6/0b/c9712ef9e27b0a854a2b3b37df0ce20a04767cb49b27d0df39b8329bcd04/blinkpy-0.25.9.tar.gz", hash = "sha256:4c135a77823e8dcfe72be601c0462326cf1c1725a193506ca638e09bbf4cf1bb", size = 71464, upload-time = "2026-07-21T15:55:05.201Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/ce/77663aba2c9a67ee036958de8a73d05505dac284324e85198576d41fd3bd/blinkpy-0.26.0.tar.gz", hash = "sha256:c01431a876788a56b4a77db310b12fc1dbd26ee4b924c55b562d6d667e7ae4e6", size = 84008, upload-time = "2026-12-07T20:29:54.834Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/47/309a4b53b2178d361f4fd0bbd2ebb01af0d0acd4584ba490c2f462a1a808/blinkpy-0.25.9-py3-none-any.whl", hash = "sha256:ef2d987f291d1f892f8a998686088a1a722c63a147b6c4588b41a639977a34c8", size = 40911, upload-time = "2026-07-21T15:55:04.021Z" },
+    { url = "https://files.pythonhosted.org/packages/24/e0/b17d9f11057881749473b3009aaa05f8d5ffc31a61bbeaec16376837a37b/blinkpy-0.26.0-py3-none-any.whl", hash = "sha256:82e1b6f13804a756f692f499fb954de3aadd55569055fcd34904dd2d05b2efd9", size = 45558, upload-time = "2026-12-07T20:29:53.499Z" },
 ]
 
 [[package]]
