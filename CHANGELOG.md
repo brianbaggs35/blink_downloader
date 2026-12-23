@@ -3,7 +3,8 @@
 ## [1.5.1] - 2026-12-23
 
 - Updated Python to 3.14.11
-- Updated backend and frontend dependencies (TypeScript and Video.js are unchanged)
+- Updated backend and frontend dependencies (Video.js stays on 8.x)
+- Updated TypeScript to 6.0.3
 - Updated Playwright to 1.66.1 and Trivy to 0.77.0 in CI
 
 ## [1.5.0] - 2026-11-21
