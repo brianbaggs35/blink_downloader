@@ -63,12 +63,12 @@ COPY --from=uv-binary /uv /usr/local/bin/uv
 
 # Chainguard's python:latest-dev has moved on to 3.15, but onnxruntime-gpu has
 # no cp315 wheels yet (project requires >=3.14), so build the venv on a
-# uv-managed 3.14.10 (python-build-standalone, glibc) kept inside /app so the
+# uv-managed 3.14.11 (python-build-standalone, glibc) kept inside /app so the
 # prod stage can copy it next to the venv its symlinks point at.
 ENV UV_PROJECT_ENVIRONMENT=/app/.venv \
     UV_LINK_MODE=copy \
     UV_COMPILE_BYTECODE=1 \
-    UV_PYTHON=3.14.10 \
+    UV_PYTHON=3.14.11 \
     UV_PYTHON_PREFERENCE=only-managed \
     UV_PYTHON_INSTALL_DIR=/app/python
 
@@ -84,7 +84,7 @@ COPY backend/pyproject.toml backend/uv.lock ./
 # The runtime uses only the isolated venv, so drop the managed interpreter's
 # bootstrap installers and their bundled libraries before copying it.
 RUN uv sync --frozen --no-dev --no-install-project \
-    && uv pip install --python /app/.venv/bin/python --force-reinstall opencv-python-headless==5.0.0.93 \
+    && uv pip install --python /app/.venv/bin/python --force-reinstall opencv-python-headless==5.1.0.95 \
     && uv pip uninstall --system --break-system-packages \
         --python "$(/app/.venv/bin/python -c 'import sys; print(sys._base_executable)')" \
         pip setuptools
