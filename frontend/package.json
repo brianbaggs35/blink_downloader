@@ -28,7 +28,7 @@
     "primevue": "^5.0.6",
     "video.js": "^8.24.2",
     "vue": "^3.5.47",
-    "vue-router": "^5.5.1"
+    "vue-router": "^5.7.6"
   },
   "overrides": {
     "@redocly/openapi-core": {
