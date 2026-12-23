@@ -1,29 +1,29 @@
 [project]
 name = "blink-backend"
-version = "1.5.0"
+version = "1.5.1"
 description = "Blink AI Security Platform — API and background worker"
 requires-python = ">=3.14"
 license = "MIT"
 dependencies = [
-    "fastapi>=0.165.0",
-    "uvicorn[standard]>=0.54.0",
-    "sqlalchemy[asyncio]>=2.0.52,<2.1",
+    "fastapi>=0.168.4",
+    "uvicorn[standard]>=0.58.0",
+    "sqlalchemy[asyncio]>=2.0.59,<2.1",
     "asyncpg>=0.32.0",
     "alembic>=1.20.1",
     "pydantic>=2.14.4",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
     "fastapi-users[sqlalchemy]>=15.0.5",
     "arq>=0.28.0",
     # redis-py is capped <6 by arq; the Redis *server* still runs 8.x.
     "redis>=5.2,<6",
     "certifi>=2026.11.20",
-    "cryptography>=50.0.2",
+    "cryptography>=51.0.1",
     "structlog>=26.1.0",
-    "blinkpy>=0.25.9",
-    "httpx>=0.28.1",
-    "openai>=3.57.0",
-    "anthropic>=2.12.0",
-    "ollama>=0.6.3",
+    "blinkpy>=0.26.0",
+    "httpx>=0.29.0",
+    "openai>=3.76.1",
+    "anthropic>=2.25.0",
+    "ollama>=0.6.5",
     "pillow>=13.0.0",
     "numpy>=2.5.5",
     # Storage archive integrations (app/integrations/) - S3 (boto3), Google
@@ -31,10 +31,10 @@ dependencies = [
     # OAuth token lifecycle (msal; file operations go straight to Microsoft
     # Graph over httpx, already a dependency - Microsoft has no separate
     # "OneDrive files" SDK). All pure Python, no native extensions.
-    "boto3>=1.44.9",
-    "google-auth-oauthlib>=1.5.0",
-    "google-api-python-client>=2.202.0",
-    "msal>=1.39.0",
+    "boto3>=1.45.7",
+    "google-auth-oauthlib>=1.6.0",
+    "google-api-python-client>=2.204.1",
+    "msal>=1.40.0",
     "oauthlib>=4.0.1",
     # GPU build on x86_64 (the only arch it ships wheels for at all) so an
     # NVIDIA GPU is actually usable for biometrics without a system-wide
@@ -57,7 +57,7 @@ dependencies = [
     # minimal Wolfi prod runtime, where it crashes `import cv2` outright. The
     # prod Dockerfile force-reinstalls opencv-python-headless (same upstream
     # version, GL-free) over it after `uv sync` to fix this; see there.
-    "insightface>=2.1.0",
+    "insightface>=2.2",
     "pgvector>=0.5.1",
 ]
 
@@ -67,7 +67,7 @@ dev = [
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
     "asgi-lifespan>=2.1.0",
-    "ruff>=0.17.6",
+    "ruff>=0.17.8",
     "pyright>=1.1.414",
     "bandit>=1.9.4",
 ]

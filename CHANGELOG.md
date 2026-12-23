@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.5.1] - 2026-12-23
+
+- Updated Python to 3.14.11
+- Updated backend and frontend dependencies (TypeScript and Video.js are unchanged)
+- Updated Playwright to 1.66.1 and Trivy to 0.77.0 in CI
+
 ## [1.5.0] - 2026-11-21
 
 - Updated python to 3.14.10
